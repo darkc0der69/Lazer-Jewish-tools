@@ -1,0 +1,25 @@
+{
+  "name": "LAZER Jewish Tools",
+  "short_name": "Jewish Tools",
+  "description": "100 Jewish tools in your browser \u2014 siddur by nusach, zmanim, minyan and shul, Hebrew calendar, language, Shabbat and learning. Hebrew first, private, offline-ready.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#050807",
+  "theme_color": "#050807",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

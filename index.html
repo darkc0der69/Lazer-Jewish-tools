@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="version" content="1.73.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#050807" />
+<meta name="description" content="LAZER JEWISH TOOLS — Siddur, zmanim &amp; minyan tools on vorhand.co.uk. All 100 Jewish tools live (Liturgy &amp; Brachot, Zmanim, Minyan &amp; Shul, Calendar &amp; Dates, Hebrew Language, Home, Kitchen &amp; Shabbat, Learning &amp; Community). All local, no sign-up, no tracking." />
+<title>LAZER JEWISH TOOLS — Siddur, zmanim &amp; minyan · vorhand.co.uk</title>
+<link rel="canonical" href="https://www.vorhand.co.uk./" />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="apple-touch-icon" href="./favicon.svg" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="LAZER Jewish" />
+<link rel="stylesheet" href="./jewish.css?v=1.73.0" />
+<link rel="stylesheet" href="./header.css?v=1.73.0" />
+<link rel="stylesheet" href="./featured.css?v=1.73.0" />
+<script src="./header.js?v=1.73.0" defer></script>
+<script src="./pwa.js?v=1.73.0" defer></script>
+  <script src="./command-palette.js?v=1.73.0" defer></script>
+  <script src="./platform.js?v=1.73.0" defer></script>
+<script>(function(){try{var s=localStorage.getItem('vorhand-tools:theme');document.documentElement.dataset.theme=s==='light'||s==='dark'?s:(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');}catch(e){}})();</script>
+<script src="./jewish-registry.js?v=1.73.0" defer></script>
+<script src="./featured.js?v=1.73.0" defer></script>
+<script src="./jewish-app.js?v=1.73.0" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to Jewish tools</a>
+  <header class="u-header" data-section="jewish">
+    <a class="u-home" href="./" aria-label="Home — choose Tools, Games, Jewish or About Me" title="Home"><span aria-hidden="true">🏠</span><span class="u-home-label">Home</span></a>
+    <p class="u-brand"><span class="u-caret" aria-hidden="true">&gt;_</span> LAZER <span class="u-brand-section">JEWISH TOOLS</span></p>
+    <button class="u-menu-btn" type="button" aria-expanded="false" aria-controls="u-nav" aria-label="Open navigation menu"><span class="u-menu-icon" aria-hidden="true">☰</span><span class="u-menu-label">Menu</span></button>
+    <nav class="u-nav" id="u-nav" aria-label="Sections">
+      <a class="u-nav-link" href="https://www.vorhand.co.uk/tools"><span aria-hidden="true">🛠️</span> Tools</a>
+      <a class="u-nav-link" href="https://www.vorhand.co.uk/games"><span aria-hidden="true">🎮</span> Games</a>
+      <a class="u-nav-link" href="./" aria-current="page"><span aria-hidden="true">🕎</span> Jewish Tools</a>
+      <a class="u-nav-link" href="https://www.vorhand.co.uk/about"><span aria-hidden="true">👤</span> About Me</a>
+      <span class="u-nav-sep" aria-hidden="true"></span>
+      <button class="u-nav-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light theme" title="Switch theme"><span id="theme-toggle-icon" aria-hidden="true">☀</span><span id="theme-toggle-label">Light</span></button>
+    </nav>
+  </header>
+<main id="main" class="page">
+  <section class="hero">
+    <p class="kicker">// JEWISH TOOLS · <span id="live-count">100 LIVE</span> OF 100 · ALL LOCAL · v1.73.0</p>
+    <h1>Siddur, zmanim<br /><span class="hero-accent">&amp; minyan.</span></h1>
+    <p class="hero-sub">Jewish tools that run entirely in your browser — no uploads, no sign-up, no tracking. <strong id="live-line">100 tools live now</strong> (A Liturgy &amp; Brachot, B Zmanim, C Minyan &amp; Shul, D Calendar &amp; Dates, E Hebrew Language, F Home, Kitchen &amp; Shabbat and G Learning &amp; Community) — the complete hub, searchable below. Zmanim are a calculated guide — verify lema'aseh with your local Rav / shul.</p>
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="jewish-search" class="search-input" type="search" placeholder="Search — “shacharis”, “שחרית”, “bentching”, “candle lighting”…" autocomplete="off" enterkeyhint="search" autocapitalize="off" spellcheck="false" aria-label="Search Jewish tools" />
+      <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter Jewish tools by category"></div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="stage" class="stage" hidden aria-labelledby="stage-title">
+    <div class="stage-head">
+      <h2 id="stage-title" tabindex="-1"></h2>
+      <div class="stage-actions btn-group">
+        <button class="btn stage-back" id="stage-close" type="button">← Back to Jewish tools</button>
+        <button class="btn heart-btn" id="stage-heart" type="button" data-heart aria-pressed="false">🤍 Favourite</button>
+        <button class="btn" id="stage-copy" type="button">Copy output</button>
+        <button class="btn" id="stage-download" type="button">Download</button>
+        <button class="btn" id="stage-reset" type="button">↻ Reset</button>
+      </div>
+    </div>
+    <p class="stage-meta"><span id="stage-status" role="status" aria-live="polite"></span></p>
+    <p class="muted small" id="stage-desc"></p>
+    <div id="stage-root" class="stage-root"></div>
+  </section>
+
+  <section class="browse-sections" aria-label="Featured Jewish tools">
+    <div data-shelf="jewish-highlights"></div>
+    <div data-shelf="jewish-shabbat"></div>
+    <div data-shelf="jewish-bundles"></div>
+    <div data-shelf="jewish-gems"></div>
+    <div data-shelf="jewish-new"></div>
+    <div data-shelf="jewish-categories"></div>
+  </section>
+  <section class="browse-sections" aria-labelledby="pinned-title" id="pinned-section">
+    <h2 class="section-title" id="pinned-title">❤️ Your favourites (0) &amp; recent</h2>
+    <p class="muted" id="pinned-empty">No favourites yet — tap 🤍 Favourite on any tool and it will live here, saved on this device.</p>
+    <div class="grid" id="pinned-grid"></div>
+  </section>
+  <section aria-labelledby="all-title">
+    <h2 class="section-title" id="all-title">All Jewish tools</h2>
+    <div class="cat-head" id="cat-head" hidden></div>
+    <div class="grid" id="grid"></div>
+    <p class="muted" id="empty" hidden>No Jewish tools match — try “siddur”, “zmanim”, “שבת” or clear the filters.</p>
+  </section>
+
+  <section class="offline-panel">
+    <h2>⬇ Works offline too</h2>
+    <p><strong>Download for offline use</strong> saves the tools, games and Jewish Tools hub on this device. Nothing is cached until you press the button, and the website still updates normally when you are online. All local — no account, no tracking.</p>
+    <div class="offline-actions btn-group">
+      <button class="btn btn-primary" type="button" data-pwa-download>⬇ Download for offline use</button>
+      <button class="btn" type="button" data-pwa-install hidden>Install app</button>
+      <button class="btn" type="button" data-pwa-update-pack hidden>Update offline pack</button>
+      <button class="btn" type="button" data-pwa-clear hidden>Clear offline cache</button>
+    </div>
+    <div data-pwa-progress hidden><p data-pwa-progress-label aria-live="polite"></p></div>
+    <p data-pwa-status role="status" aria-live="polite"></p>
+    <p class="muted small" data-pwa-pack-info></p>
+  </section>
+  <footer><p class="muted small">LAZER JEWISH TOOLS v1.73.0 · <span id="foot-count">100 of 100 Jewish tools live</span> · siddur text CC-BY/PD (see tool notes) · <a href="https://www.vorhand.co.uk/tools">LAZER Tools</a> · <a href="https://www.vorhand.co.uk/games">LAZER Games</a> · <a href="./">vorhand.co.uk</a></p></footer>
+</main>
+<noscript><p style="padding:1rem">LAZER JEWISH TOOLS needs JavaScript — every tool runs locally in your browser. <a href="https://www.vorhand.co.uk/tools">Tools</a> · <a href="https://www.vorhand.co.uk/games">Games</a> · <a href="https://www.vorhand.co.uk/about">About Me</a></p></noscript>
+</body>
+</html>
